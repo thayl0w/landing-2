@@ -1,0 +1,7 @@
+---
+pid: 0
+cwd: "c:\Users\Doneverse\landing 2"
+command: "cd \"c:\\Users\\Doneverse\\landing 2\" && python -m http.server 8080"
+started_at: 2026-06-29T13:08:55.546Z
+running_for_ms: 0        
+---
